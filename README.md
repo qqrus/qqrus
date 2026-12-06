@@ -1,4 +1,5 @@
-![Maksim — AI Engineering & Product Development](assets/hero.svg)
+
+![Maksim — AI Engineering & Product Development](hero.svg)
 
 I build AI-powered applications and software products, connecting applied AI, machine learning, and practical software engineering.
 
@@ -6,7 +7,7 @@ I build AI-powered applications and software products, connecting applied AI, ma
 
 ## Selected projects
 
-[![TenderLens — document intelligence](assets/tenderlens.svg)](https://github.com/qqrus/tenderlens)
+[![TenderLens — document intelligence](tenderlens.svg)](https://github.com/qqrus/tenderlens)
 
 AI-assisted tender document analysis with hybrid retrieval, OCR, and answers backed by verifiable page-level evidence. An experimental MVP under development.
 
@@ -14,7 +15,7 @@ AI-assisted tender document analysis with hybrid retrieval, OCR, and answers bac
 
 [Repository →](https://github.com/qqrus/tenderlens)
 
-[![PredictCS — market forecasting](assets/predictcs.svg)](https://github.com/qqrus/PredictCS)
+[![PredictCS — market forecasting](predictcs.svg)](https://github.com/qqrus/PredictCS)
 
 ML-powered analytics for CS2 item markets, combining historical prices, news sentiment, and seven-day price forecasting.
 
@@ -22,7 +23,7 @@ ML-powered analytics for CS2 item markets, combining historical prices, news sen
 
 [Repository →](https://github.com/qqrus/PredictCS)
 
-[![CollabCode AI — collaborative development](assets/collabcode.svg)](https://github.com/qqrus/hakanot4)
+[![CollabCode AI — collaborative development](collabcode.svg)](https://github.com/qqrus/hakanot4)
 
 Hackathon MVP for real-time collaborative coding, AI-assisted code review, and isolated code execution.
 
@@ -32,11 +33,11 @@ Hackathon MVP for real-time collaborative coding, AI-assisted code review, and i
 
 ## Building products
 
-![Food Race — food marketplace](assets/food-race.svg)
+![Food Race — food marketplace](food-race.svg)
 
-A marketplace concept connecting food businesses and consumers, with a focus on discounted surplus food and pickup. In development.
+A marketplace connecting food businesses and consumers, with a focus on discounted surplus food and pickup. In development.
 
-![Pereplyot Studio — interactive education](assets/pereplyot.svg)
+![Pereplyot Studio — interactive education](pereplyot.svg)
 
 A product initiative focused on interactive educational experiences and game development. In development.
 
@@ -45,10 +46,10 @@ A product initiative focused on interactive educational experiences and game dev
 | Area | Technologies and approaches |
 | :--- | :--- |
 | Applied AI | LLM APIs, hybrid retrieval, vector search, OCR |
-| Machine learning | Python, scikit-learn, XGBoost, NLP, forecasting |
-| Backend & data | FastAPI, PostgreSQL, Redis, TimescaleDB |
+| Machine Learning | Python, scikit-learn, XGBoost, NLP, forecasting |
+| Backend & Data | FastAPI, PostgreSQL, Redis, TimescaleDB |
 | Infrastructure | Docker, Celery, Git |
-| Product engineering | React, TypeScript, Next.js |
+| Product Engineering | React, TypeScript, Next.js |
 
 ## Activity
 
@@ -56,4 +57,8 @@ A product initiative focused on interactive educational experiences and game dev
 
 ---
 
+<div align="center">
+
 *Intelligence. Engineering. Products.*
+
+</div>
